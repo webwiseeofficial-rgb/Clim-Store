@@ -1,5 +1,4 @@
-document.getElementById('mb').onclick=function(){var n=document.querySelector('nav');var o=n.classList.toggle('o');this.setAttribute('aria-expanded',o)};
+var b=document.getElementById('mb');b.onclick=function(){var o=document.querySelector('nav').classList.toggle('on');b.setAttribute('aria-expanded',o)};
 var f=document.getElementById('devis');
-if(f)f.onsubmit=function(e){e.preventDefault();var d=new FormData(f);
-var m='Bonjour Clim Store,%0ANom : '+encodeURIComponent(d.get('nom'))+'%0ATéléphone : '+encodeURIComponent(d.get('tel'))+'%0ABesoin : '+encodeURIComponent(d.get('type'))+'%0A'+encodeURIComponent(d.get('msg'));
-window.open('https://wa.me/213555812976?text='+m,'_blank')};
+if(f)f.onsubmit=function(e){e.preventDefault();var d=new FormData(f),E=encodeURIComponent;
+window.open('https://wa.me/213555812976?text='+E('Bonjour Clim Store,\nNom : '+d.get('nom')+'\nTéléphone : '+d.get('tel')+'\nBesoin : '+d.get('type')+'\n'+d.get('msg')),'_blank')};
