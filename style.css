@@ -20,7 +20,7 @@ nav a:hover{color:var(--bl)}nav a[aria-current]{border-color:var(--bl)}
 #mb{display:none;background:none;border:1px solid var(--ln);border-radius:8px;padding:8px 14px;font:600 14px Inter;color:var(--nv)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--or);outline-offset:2px}
 /* hero */
-.hero{position:relative;background:linear-gradient(90deg,#d6e7fc 0,#d6e7fc 36%,#d6e7fcd9 52%,#d6e7fc00 76%),url(/img/hero.jpg) right center/cover #d6e7fc;min-height:480px;display:flex;align-items:center}
+.hero{position:relative;background:linear-gradient(90deg,#fff 0,#fff 36%,#ffffffcc 52%,#fff0 76%),url(/img/hero.jpg) right center/cover #eef3f9;min-height:480px;display:flex;align-items:center}
 .hero .w{width:100%;padding-top:56px;padding-bottom:56px}.hin{max-width:620px}
 .big{display:flex;align-items:center;gap:14px;margin-bottom:34px}.big .i{font-size:76px;color:var(--bl);stroke-width:1.9}
 .big b{display:block;font:800 clamp(2.6rem,5.4vw,4.1rem)/1 Inter;letter-spacing:-.02em;color:var(--nv)}.big b em{font-style:normal;color:var(--or)}
@@ -78,7 +78,7 @@ footer h4{color:#fff;font-size:15px;margin:0 0 16px}footer a{display:block;margi
 footer .lg b{color:#fff}footer .lg .i{color:#6fb0ff}footer .lg small{color:#9db4d8}footer p{margin-top:16px;max-width:300px}
 .fb{border-top:1px solid #ffffff22;padding:20px 0 calc(20px + env(safe-area-inset-bottom,0));font-size:13px}
 @media(max-width:980px){.g4{grid-template-columns:repeat(2,1fr)}.strip .w{grid-template-columns:repeat(2,1fr)}.promo,.ab,.eg{grid-template-columns:1fr}.g3{grid-template-columns:1fr}.fg{grid-template-columns:1fr 1fr}.tags{display:none}
-.hero{background:linear-gradient(180deg,#d6e7fcf2 0,#d6e7fcf2 55%,#d6e7fc80 100%),url(/img/hero.jpg) right bottom/cover}}
+.hero{background:linear-gradient(180deg,#fffffff2 0,#fffffff2 55%,#fff6 100%),url(/img/hero.jpg) right bottom/cover}}
 @media(max-width:760px){#mb{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;height:auto;gap:0;padding:8px 28px 16px;border-bottom:1px solid var(--ln)}nav.on{display:flex}nav a{height:auto;padding:12px 0;border:0;width:100%}header .btn{display:none}
 section{padding:52px 0}.g4,.g2,.ft,.fg{grid-template-columns:1fr}.strip .w{grid-template-columns:1fr}.big .i{font-size:56px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
