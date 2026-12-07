@@ -91,4 +91,4 @@ section{padding:52px 0}.g4,.g2,.ft,.fg{grid-template-columns:1fr}.strip .w{grid-
 @media(max-width:760px){.topbar .w{justify-content:center}.tl{display:none}.tc{gap:22px}}
 
 /* centered CTA */
-.hd.ctr{flex-direction:column;justify-content:center;text-align:center;gap:24px}
+.hd.ctr{flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:24px;margin:0 auto}
