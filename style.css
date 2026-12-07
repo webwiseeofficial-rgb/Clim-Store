@@ -82,3 +82,13 @@ footer .lg b{color:#fff}footer .lg .i{color:#6fb0ff}footer .lg small{color:#9db4
 @media(max-width:760px){#mb{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;height:auto;gap:0;padding:8px 28px 16px;border-bottom:1px solid var(--ln)}nav.on{display:flex}nav a{height:auto;padding:12px 0;border:0;width:100%}header .btn{display:none}
 section{padding:52px 0}.g4,.g2,.ft,.fg{grid-template-columns:1fr}.strip .w{grid-template-columns:1fr}.big .i{font-size:56px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* top bar */
+.topbar{background:var(--nv);color:#dbe5f5;font:500 13.5px/1 Inter,system-ui,sans-serif}
+.topbar .w{display:flex;align-items:center;justify-content:space-between;height:42px;gap:20px}
+.topbar a{display:inline-flex;align-items:center;gap:8px;transition:.15s}.topbar a:hover{color:#fff}
+.topbar .i{font-size:16px;color:var(--or)}.tc{display:flex;gap:26px}
+@media(max-width:760px){.topbar .w{justify-content:center}.tl{display:none}.tc{gap:22px}}
+
+/* centered CTA */
+.hd.ctr{flex-direction:column;justify-content:center;text-align:center;gap:24px}
