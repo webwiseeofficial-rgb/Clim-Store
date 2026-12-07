@@ -48,7 +48,7 @@ h2{font-size:clamp(1.7rem,2.6vw,2.2rem);font-weight:800;letter-spacing:-.015em}
 .ar{position:absolute;right:18px;bottom:18px;width:36px;height:36px;border-radius:50%;background:var(--bl);color:#fff;display:grid;place-items:center;font-size:16px}
 .cd.t .bd{padding:24px}.cd.t .ic{font-size:30px;color:var(--bl);display:block;margin-bottom:14px}
 /* promo */
-.promo{display:grid;grid-template-columns:.8fr 1.5fr 1fr;background:#fff;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:0}
+.promo{display:grid;grid-template-columns:.8fr 1.5fr 1fr;background:#fff;border:1px solid var(--ln);border-radius:14px;overflow:hidden;box-shadow:0 6px 24px #0d214512;width:min(1184px,calc(100% - 56px));margin:0 auto;padding:0}
 .pa{background:linear-gradient(135deg,#eaf3fd,#fff);display:grid;place-items:center;padding:36px 24px}
 .bdg{background:var(--nv);color:#fff;border-radius:12px;padding:20px 24px;box-shadow:0 10px 30px #0d214540}.bdg small{display:block;font:600 11px Inter;letter-spacing:.12em;color:#9fc4ff}.bdg b{display:block;font:800 30px/1.1 Inter;margin:6px 0}
 .pb{padding:40px 36px}.pb h2{font-weight:300;font-size:clamp(1.9rem,3vw,2.7rem);letter-spacing:-.02em}
